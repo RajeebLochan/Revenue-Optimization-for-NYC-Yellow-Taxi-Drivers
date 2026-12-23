@@ -33,7 +33,7 @@ Download the PDF report from this repository to explore the full analysis and re
 
 ## License
 
-This project is released under the [MIT License](LICENSE).
+This project is released under the MIT License.
 
 ---
 
